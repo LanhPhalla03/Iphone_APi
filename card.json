@@ -1,0 +1,344 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro Max",
+    "firstprice": 1299.00,
+    "price": 1199.00,
+    "rating": "4.8 (15.2k)",
+    "label": "Best Seller",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-naturaltitanium?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1692845702774"
+  },
+  {
+    "id": 2,
+    "name": "iPhone 17 Pro Max",
+    "firstprice": 1999.00,
+    "price": 1699.00,
+    "rating": "4.9 (5k)",
+    "label": "Latest",
+    "pic": "https://i.pinimg.com/1200x/08/2d/0a/082d0aef7eeb758b03b67b73a95de841.jpg"
+  },
+  {
+    "id": 3,
+    "name": "iPhone 17 Pro",
+    "firstprice": 1099.00,
+    "price": 999.00,
+    "rating": "4.8 (4.7k)",
+    "label": "Latest",
+    "pic": "https://i.pinimg.com/736x/ae/a3/bd/aea3bd147dadbd9444203e5663ecc0d7.jpg"
+  },
+  {
+    "id": 4,
+    "name": "iPhone 17",
+    "firstprice": 799.00,
+    "price": 749.00,
+    "rating": "4.7 (4.0k)",
+    "label": "New",
+    "pic": "https://i.pinimg.com/1200x/7c/4e/a7/7c4ea7ae22e206eda1897d26fd137a68.jpg"
+  },
+  {
+    "id": 5,
+    "name": "iPhone 17 Air (2025)",
+    "firstprice": 999.00,
+    "price": 949.00,
+    "rating": "4.8 (3.2k)",
+    "label": "Sleek",
+    "pic": "https://i.pinimg.com/736x/3c/ce/27/3cce27b9c11aeb46e0ad1d26c197b30f.jpg"
+  },
+  {
+    "id": 6,
+    "name": "iPhone 16e",
+    "firstprice": 699.00,
+    "price": 599.00,
+    "rating": "4.5 (2.8k)",
+    "label": "Value Pick",
+    "pic": "https://i.pinimg.com/736x/e3/52/ad/e352adbbb2d0972f2569c9d82bedc364.jpg"
+  },
+  {
+    "id": 7,
+    "name": "iPhone 15 Pro",
+    "firstprice": 1099.00,
+    "price": 999.00,
+    "rating": "4.7 (12.9k)",
+    "label": "Popular",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-naturaltitanium?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1692845699311"
+  },
+  {
+    "id": 8,
+    "name": "iPhone 15 Plus",
+    "firstprice": 999.00,
+    "price": 899.00,
+    "rating": "4.6 (10.5k)",
+    "label": "New",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-finish-select-202309-6-7inch-pink?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1692923777972"
+  },
+  {
+    "id": 9,
+    "name": "iPhone 15",
+    "firstprice": 899.00,
+    "price": 799.00,
+    "rating": "4.6 (9.8k)",
+    "label": "New",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-blue?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1692923776929"
+  },
+  {
+    "id": 10,
+    "name": "iPhone 14 Pro Max",
+    "firstprice": 799.00,
+    "price": 699.00,
+    "rating": "4.5 (8.1k)",
+    "label": "Best Seller",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-7inch-deeppurple?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1663703841896"
+  },
+  {
+    "id": 11,
+    "name": "iPhone 14 Pro",
+    "firstprice": 699.00,
+    "price": 599.00,
+    "rating": "4.5 (7.4k)",
+    "label": "Popular",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-1inch-gold?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1663703841896"
+  },
+  {
+    "id": 12,
+    "name": "iPhone 14 Plus",
+    "firstprice": 699.00,
+    "price": 629.00,
+    "rating": "4.4 (6.5k)",
+    "label": "Popular",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-14-finish-select-202209-6-7inch-blue?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1661958176070"
+  },
+  {
+    "id": 13,
+    "name": "iPhone 14",
+    "firstprice": 629.00,
+    "price": 579.00,
+    "rating": "4.3 (5.8k)",
+    "label": "Popular",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-14-finish-select-202209-6-1inch-purple?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1661958189360"
+  },
+  {
+    "id": 14,
+    "name": "iPhone 13 Pro Max",
+    "firstprice": 699.00,
+    "price": 599.00,
+    "rating": "4.4 (7.2k)",
+    "label": "Best Seller",
+    "pic": "https://i.pinimg.com/736x/19/9d/03/199d0364ac487c111f15988b616af1cd.jpg"
+  },
+  {
+    "id": 15,
+    "name": "iPhone 13 Pro",
+    "firstprice": 629.00,
+    "price": 549.00,
+    "rating": "4.4 (6.8k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/736x/92/23/a6/9223a6d459c0cbcef501808682021a10.jpg"
+  },
+  {
+    "id": 16,
+    "name": "iPhone 13",
+    "firstprice": 599.00,
+    "price": 499.00,
+    "rating": "4.4 (6.9k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/736x/e5/08/6a/e5086ad1ca17ff3c75c16552b292601b.jpg"
+  },
+  {
+    "id": 17,
+    "name": "iPhone 13 Mini",
+    "firstprice": 549.00,
+    "price": 459.00,
+    "rating": "4.2 (5.9k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/736x/27/4e/92/274e9200ffa481416b7a907ecea7ff50.jpg"
+  },
+  {
+    "id": 18,
+    "name": "iPhone 12",
+    "firstprice": 499.00,
+    "price": 429.00,
+    "rating": "4.2 (5.5k)",
+    "label": "Value Pick",
+    "pic": "https://i.pinimg.com/736x/24/7c/04/247c04a2e6de6961c5183fc27aa7d777.jpg"
+  },
+  {
+    "id": 19,
+    "name": "iPhone 12 Mini",
+    "firstprice": 469.00,
+    "price": 399.00,
+    "rating": "4.1 (4.8k)",
+    "label": "Value Pick",
+    "pic": "https://i.pinimg.com/1200x/4c/97/52/4c9752370eaedd657c57f80b8cf9be64.jpg"
+  },
+  {
+    "id": 20,
+    "name": "iPhone SE (3rd Gen)",
+    "firstprice": 499.00,
+    "price": 429.00,
+    "rating": "4.3 (5.2k)",
+    "label": "Budget",
+    "pic": "https://i.pinimg.com/1200x/c8/29/33/c829332e828e27713d43b82e314662a3.jpg"
+  },
+  {
+    "id": 21,
+    "name": "MacBook Pro 16-inch (M3 Max)",
+    "firstprice": 3499.00,
+    "price": 3299.00,
+    "rating": "4.9 (6.3k)",
+    "label": "Best Seller",
+    "pic": "https://i.pinimg.com/1200x/c4/05/1a/c4051a153384d172cf9fbe4e38b826a9.jpg"
+  },
+  {
+    "id": 22,
+    "name": "MacBook Pro 14-inch (M3 Pro)",
+    "firstprice": 2499.00,
+    "price": 2299.00,
+    "rating": "4.8 (5.1k)",
+    "label": "Latest",
+    "pic": "https://i.pinimg.com/1200x/a9/4c/b9/a94cb998a7efe4324556183ca20bc6f9.jpg"
+  },
+  {
+    "id": 23,
+    "name": "MacBook Air 15-inch (M2)",
+    "firstprice": 1499.00,
+    "price": 1399.00,
+    "rating": "4.7 (7.2k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/1200x/96/15/51/9615512496990d4dcf424e26070bcae7.jpg"
+  },
+  {
+    "id": 24,
+    "name": "MacBook Air 13-inch (M2)",
+    "firstprice": 1299.00,
+    "price": 1199.00,
+    "rating": "4.6 (8.4k)",
+    "label": "Value Pick",
+    "pic": "https://i.pinimg.com/736x/a1/14/9a/a1149ac3036682cff72278b29674d65b.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Mac Studio (M2 Ultra)",
+    "firstprice": 3999.00,
+    "price": 3799.00,
+    "rating": "4.9 (3.8k)",
+    "label": "Pro Power",
+    "pic": "https://i.pinimg.com/1200x/7f/73/11/7f7311f2432aa15d88ad6772ed00216b.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Mac Studio (M2 Max)",
+    "firstprice": 1999.00,
+    "price": 1799.00,
+    "rating": "4.8 (3.0k)",
+    "label": "Performance",
+    "pic": "https://i.pinimg.com/1200x/d9/3e/aa/d93eaa4b809355868201dfc57eee8881.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Mac Mini (M2 Pro)",
+    "firstprice": 1299.00,
+    "price": 1199.00,
+    "rating": "4.7 (4.5k)",
+    "label": "Compact Power",
+    "pic": "https://i.pinimg.com/1200x/37/cd/31/37cd31fef950c371ad6be339433c9447.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Mac Mini (M2)",
+    "firstprice": 699.00,
+    "price": 599.00,
+    "rating": "4.6 (6.1k)",
+    "label": "Budget",
+    "pic": "https://i.pinimg.com/1200x/c3/46/f1/c346f160d4b638d80cbe092c4a474232.jpg"
+  },
+  {
+    "id": 29,
+    "name": "iMac 24-inch (M3)",
+    "firstprice": 1799.00,
+    "price": 1699.00,
+    "rating": "4.8 (4.9k)",
+    "label": "All-in-One",
+    "pic": "https://i.pinimg.com/736x/9d/07/9d/9d079d310ec9d2b12c4d2091429655f1.jpg"
+  },
+  {
+    "id": 30,
+    "name": "iMac 24-inch (M1)",
+    "firstprice": 1499.00,
+    "price": 1299.00,
+    "rating": "4.6 (7.3k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/1200x/ae/e2/18/aee2183af23cf17b18f8728ddbe5f0ae.jpg"
+  },
+  {
+    "id": 31,
+    "name": "iPad Pro 13-inch (M4)",
+    "firstprice": 1499.00,
+    "price": 1399.00,
+    "rating": "4.9 (5.2k)",
+    "label": "Best Seller",
+    "pic": "https://i.pinimg.com/736x/90/e6/a0/90e6a06788c1cffa3de228e4390bb132.jpg"
+  },
+  {
+    "id": 32,
+    "name": "iPad Pro 11-inch (M2)",
+    "firstprice": 1199.00,
+    "price": 1099.00,
+    "rating": "4.9 (4.8k)",
+    "label": "Latest",
+    "pic": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/ipad-pro-11-select-wifi-spacegray-202210?wid=940&hei=1112&fmt=p-jpg&qlt=95&.v=1664411207213"
+  },
+  {
+    "id": 33,
+    "name": "iPad Air 13-inch (M2)",
+    "firstprice": 899.00,
+    "price": 849.00,
+    "rating": "4.8 (7.5k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/736x/9b/a0/70/9ba0707ceeed926ead5f5090235c350e.jpg"
+  },
+  {
+    "id": 34,
+    "name": "iPad Air 11-inch (M2)",
+    "firstprice": 749.00,
+    "price": 699.00,
+    "rating": "4.7 (8.1k)",
+    "label": "Value Pick",
+    "pic": "https://i.pinimg.com/736x/eb/8f/ea/eb8fea43cc74dee5c2bd1a8baa5dc248.jpg"
+  },
+  {
+    "id": 35,
+    "name": "iPad (11th Gen)",
+    "firstprice": 499.00,
+    "price": 459.00,
+    "rating": "4.6 (6.9k)",
+    "label": "Budget",
+    "pic": "https://i.pinimg.com/1200x/ec/74/b4/ec74b4aae0d5f98f1314d880260454ed.jpg"
+  },
+  {
+    "id": 36,
+    "name": "iPad (10th Gen)",
+    "firstprice": 449.00,
+    "price": 399.00,
+    "rating": "4.5 (7.0k)",
+    "label": "Popular",
+    "pic": "https://i.pinimg.com/736x/91/c9/90/91c990898fbca9822d19b65513e16af3.jpg"
+  },
+  {
+    "id": 37,
+    "name": "iPad Mini (6th Gen)",
+    "firstprice": 499.00,
+    "price": 459.00,
+    "rating": "4.7 (5.3k)",
+    "label": "Compact",
+    "pic": "https://i.pinimg.com/1200x/5a/70/a2/5a70a2e318cc2a319c753b720cc85026.jpg"
+  },
+  {
+    "id": 38,
+    "name": "iPad Mini (7th Gen)",
+    "firstprice": 549.00,
+    "price": 499.00,
+    "rating": "4.8 (4.1k)",
+    "label": "Newest",
+    "pic": "https://i.pinimg.com/1200x/59/c4/3e/59c43efa0f0392cca6a820031cc575cd.jpg"
+  }
+]
